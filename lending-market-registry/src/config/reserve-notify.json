@@ -1,0 +1,16 @@
+{
+  "6T4XxKerq744sSuj3jaoV6QiZ8acirf4TrPwQzHAoSy5": {
+    "4HVSvzUfQ3aP5wEDkCQRqgYMhNatenVRKPdbXUv8VvBa": [
+      {
+        "icon": "warning",
+        "content": "UST is being deprecated."
+      }
+    ],
+    "DSST29PMCVkxo8cf5ht9LxrPoMc8jAZt98t6nuJywz8p": [
+      {
+        "icon": "warning",
+        "content": "soBTC is being deprecated."
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "programs/*",
+    "cli",
+    "tx-creator",
+]
